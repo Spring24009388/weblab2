@@ -1,0 +1,66 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: 
+   Date:   
+   
+   Filename: lake_styles.css
+
+*/
+/* Custom font */
+@font-face {
+   font-family: "cac";
+   src: url("cac_champagne.woff");
+}
+/* Remove the underline，design the font color of the index box */
+body header nav ul li a{
+   color: rgb(209, 160, 199);
+   text-decoration:none;
+}
+/* background color */
+body header nav ul{
+   background-color:rgb(121, 79, 121);
+   color: aliceblue;
+}
+/* heading font */
+body section#leftcol::first-line{
+   font-family:cac;
+   font-size:xxx-large;
+   font-weight: 300;
+}
+/* Left text */
+body section{
+   background-color:black;
+   color:aliceblue;
+}
+/* Right text */
+body section#rightcol{
+   background-color:rgb(93, 39, 107);
+   color:aliceblue;
+}
+/* Font on the right */
+body section#rightcol a{
+   color:rgb(149, 126, 157);
+   text-decoration:none; 
+}
+
+blockquote{
+   color:rgb(211, 139, 211);
+}
+/* Lower left area */
+aside ul li a{
+   color:lab(70.5% 37.46 -19.74);
+}
+footer{
+   background-color:rgb(70, 53, 53,0.5);
+   color: aliceblue;
+}
+/* Title on the right */
+#rightcol h2{
+   font-family: cac;
+   font-size:xx-large;
+   font-weight: 300;
+}

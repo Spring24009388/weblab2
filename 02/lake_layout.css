@@ -1,0 +1,105 @@
+﻿@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   The Great Lakescape Lodge Layout Styles
+   Filename: lake_layout.css
+
+*/
+
+
+/* Structural Styles */
+/* each part */
+header{
+    display: grid;
+    margin: 0;
+}
+#section{
+    display: grid;
+	grid-template-columns: 2fr 1fr;
+} 
+
+section#rightcol nav{
+    padding: 10px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+} 
+/* The index bar is distributed in one row */
+header nav ul{
+    display:grid;
+     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    list-style: none;
+    margin: 0;
+    padding:10px;
+} 
+/* The background color is continuous and the border is removed */
+header nav ul li{
+    display: grid;
+    margin: 0;
+    padding:0;
+}
+/* Remove the index points */
+#rightcol nav ul{
+    display: grid;
+    list-style: none;
+}
+/* Add an inner border to the text */
+section p{
+    padding: 10px;
+}
+/* Add an inner border to the text */
+section  aside p{
+    padding: 10px;
+}
+/* The width of the picture is spread out. */
+header img{
+    display: grid;
+    width:100%;
+} 
+
+/* Two areas on the left and right */
+div.aside{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap:20px;
+}
+div.aside h1{
+    display: grid;
+    justify-items: center;
+}
+/* Design for the first area */
+.aside aside:nth-child(1){
+    background-color:rgb(241, 175, 153) ;
+    margin: 20px;
+    padding: 10px;
+    grid-template-rows: auto;
+    height: 400px;
+}
+/* Design for the second area */
+.aside aside:nth-child(2){
+    background-color:rgb(192, 171, 89) ;
+    margin: 20px;
+    padding: 10px;
+    grid-template-rows: auto;
+}
+/* Image width */
+#leftcol img{
+    display:flex;
+    width:100%;
+}
+/*Add left and right borders */
+body{
+    border-left: 20px  rgba(109, 125, 66, 0.5) solid;
+    border-right: 20px rgba(109, 125, 66,0.5) solid;
+}
+#rightcol h2{
+    display: grid;
+    border-left: 20px solid rgb(93, 39, 107);
+}
